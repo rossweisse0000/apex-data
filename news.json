@@ -1,25 +1,98 @@
 {
- "schemaVersion": 1,
- "updatedAt": "2026-12-29T15:00:00+09:00",
- "source": "試験用サンプル",
- "verified": false,
- "testData": true,
- "items": [
+ "schemaVersion": 2,
+ "dataVersion": "7.0.0",
+ "updatedAt": "2026-12-29T18:45:00+09:00",
+ "generatedAt": "2026-12-29T18:45:00+09:00",
+ "source": "EA公式ニュース／Steam公式ニュース／EAA FPS News（非公式）",
+ "notes": "公式と非公式を区別して掲載。リーク・噂・未確認情報は掲載しない。Xの投稿は直接取得しておらず、公式Xへのリンクのみ掲載。公開時刻が日付のみ確認できた記事は日付のみ記録し、時刻は推測していない。",
+ "officialLinks": [
   {
-   "title": "【試験用】公式パッチノート表示の見本",
-   "category": "パッチノート",
-   "publishedAt": "2026-12-29T15:00:00+09:00",
-   "source": "試験用サンプル",
-   "official": true,
-   "url": ""
+   "label": "EA公式ニュース",
+   "url": "https://www.ea.com/games/apex-legends/apex-legends/news"
   },
   {
-   "title": "【試験用】情報アカウント表示の見本（非公式）",
-   "category": "情報",
-   "publishedAt": "2026-12-29T15:00:00+09:00",
-   "source": "試験用サンプル",
-   "official": false,
-   "url": ""
+   "label": "EA公式サイト",
+   "url": "https://www.ea.com/games/apex-legends"
+  },
+  {
+   "label": "公式X @PlayApex",
+   "url": "https://x.com/PlayApex"
+  }
+ ],
+ "items": [
+  {
+   "id": "steam-2026-12-15-latest-update",
+   "title": "最新アップデート 12/15/2026：スプリット2開始と不具合修正",
+   "summary": "シーズン31スプリット2と新バトルパスが開始。ランクマッチメイキング一時停止、新規ユーザーフロー、ウィンターエクスプレスの途中退出ペナルティ、空のショップタブを修正し、ウィンターエクスプレスのマッチメイキングを調整。ミッドシーズン更新は2027年1月5日、パッチノートは1月4日予定と案内された。",
+   "category": [
+    "ゲームアップデート",
+    "不具合・修正情報"
+   ],
+   "sourceName": "Respawn（Steam公式ニュース）",
+   "sourceType": "official",
+   "sourceUrl": "https://store.steampowered.com/news/group/38098458/view/4184483630832909281",
+   "publishedAt": "2026-12-15",
+   "sourceUpdatedAt": null,
+   "verifiedAt": "2026-12-29T18:45:00+09:00",
+   "isOfficial": true,
+   "isPatchNotes": false,
+   "isImportant": true
+  },
+  {
+   "id": "eaa-2026-12-11-crypto-emp",
+   "title": "クリプトのEMP弱体化とウィンターエクスプレスの無敵バグ修正",
+   "summary": "非公式まとめ。公式コミュニティアカウントの発表を引用し、クリプトのEMPのシールドダメージ上限が50になったこと、ウィンターエクスプレスでリスポーン直後に無敵のまま攻撃できた問題と、ダイア帯「格上」マッチの参加コスト表示の修正を伝えている。",
+   "category": [
+    "キャラクター情報",
+    "不具合・修正情報"
+   ],
+   "sourceName": "EAA FPS News（非公式）",
+   "sourceType": "unofficial",
+   "sourceUrl": "https://fpsjp.net/archives/593270",
+   "publishedAt": "2026-12-11",
+   "sourceUpdatedAt": "2026-12-14",
+   "verifiedAt": "2026-12-29T18:45:00+09:00",
+   "isOfficial": false,
+   "isPatchNotes": false,
+   "isImportant": false
+  },
+  {
+   "id": "ea-2026-12-03-winter-express",
+   "title": "ホリデーシーズンにウィンターエクスプレスが帰ってくる",
+   "summary": "EA公式。期間限定モード「ウィンターエクスプレス」が2026年12月8日から2027年1月5日まで、ホリデー仕様のワールズエッジで開催。3部隊で列車を奪い合うモードで、ホリデースキンのストアも案内された。",
+   "category": [
+    "イベント",
+    "ゲームアップデート"
+   ],
+   "sourceName": "EA公式",
+   "sourceType": "official",
+   "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event",
+   "publishedAt": "2026-12-03",
+   "sourceUpdatedAt": null,
+   "verifiedAt": "2026-12-29T18:45:00+09:00",
+   "isOfficial": true,
+   "isPatchNotes": false,
+   "isImportant": true
+  },
+  {
+   "id": "ea-2026-11-02-cipher-patch-notes",
+   "title": "『Apex Legends™: サイファー』パッチノート",
+   "summary": "EA公式パッチノート。シーズン31「サイファー」は2026年11月3日開始。アキンボ・ウィングマン、ストロングホールド、ダイア帯以上のレジェンドバン、クリプトの作り直し、武器・バランス調整と不具合修正を掲載。",
+   "category": [
+    "パッチノート",
+    "新シーズン",
+    "キャラクター情報",
+    "武器・バランス調整"
+   ],
+   "sourceName": "EA公式",
+   "sourceType": "official",
+   "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+   "publishedAt": "2026-11-02",
+   "sourceUpdatedAt": null,
+   "verifiedAt": "2026-12-29T18:45:00+09:00",
+   "isOfficial": true,
+   "isPatchNotes": true,
+   "isImportant": true
   }
  ]
 }

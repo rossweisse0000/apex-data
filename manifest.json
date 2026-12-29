@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": "6.0.0",
- "generatedAt": "2026-12-29T18:20:00+09:00",
+ "dataVersion": "7.0.0",
+ "generatedAt": "2026-12-29T18:45:00+09:00",
  "datasets": {
   "maps": {
    "file": "maps.json",
@@ -20,8 +20,8 @@
   },
   "news": {
    "file": "news.json",
-   "updatedAt": "2026-12-29T15:00:00+09:00",
-   "sha256": "4a9a9d8a52b005b9200abab9620a1a89ab0986f1d3d71cc03ccf577e06a3329b"
+   "updatedAt": "2026-12-29T18:45:00+09:00",
+   "sha256": "a012be825cbd83dcdd25b7f56c902d3b512eef85cc346181849f814e6e534486"
   },
   "parties": {
    "file": "parties.json",
