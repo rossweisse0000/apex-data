@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-29T15:00:00+09:00",
+ "source": "試験用サンプル",
+ "verified": false,
+ "testData": true,
+ "categories": [
+  {
+   "label": "アサルトライフル",
+   "weapons": [
+    {
+     "name": "R-301カービン"
+    },
+    {
+     "name": "フラットライン"
+    },
+    {
+     "name": "ヘムロック"
+    },
+    {
+     "name": "ハボック"
+    }
+   ]
+  },
+  {
+   "label": "サブマシンガン",
+   "weapons": [
+    {
+     "name": "R-99"
+    },
+    {
+     "name": "ボルトSMG"
+    },
+    {
+     "name": "CAR SMG"
+    },
+    {
+     "name": "オルタネーター"
+    }
+   ]
+  },
+  {
+   "label": "ショットガン",
+   "weapons": [
+    {
+     "name": "ピースキーパー"
+    },
+    {
+     "name": "マスティフ"
+    },
+    {
+     "name": "EVA-8"
+    }
+   ]
+  },
+  {
+   "label": "スナイパーライフル",
+   "weapons": [
+    {
+     "name": "ロングボウ"
+    },
+    {
+     "name": "センチネル"
+    },
+    {
+     "name": "チャージライフル"
+    }
+   ]
+  }
+ ]
+}

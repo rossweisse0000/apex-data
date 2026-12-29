@@ -1,0 +1,28 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": "0.1.0-test",
+ "generatedAt": "2026-12-29T15:00:00+09:00",
+ "testData": true,
+ "datasets": {
+  "maps": {
+   "file": "maps.json",
+   "updatedAt": "2026-12-29T15:00:00+09:00"
+  },
+  "characters": {
+   "file": "characters.json",
+   "updatedAt": "2026-12-29T15:00:00+09:00"
+  },
+  "weapons": {
+   "file": "weapons.json",
+   "updatedAt": "2026-12-29T15:00:00+09:00"
+  },
+  "news": {
+   "file": "news.json",
+   "updatedAt": "2026-12-29T15:00:00+09:00"
+  },
+  "parties": {
+   "file": "parties.json",
+   "updatedAt": "2026-12-29T15:00:00+09:00"
+  }
+ }
+}

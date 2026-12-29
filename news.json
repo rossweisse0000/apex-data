@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-29T15:00:00+09:00",
+ "source": "試験用サンプル",
+ "verified": false,
+ "testData": true,
+ "items": [
+  {
+   "title": "【試験用】公式パッチノート表示の見本",
+   "category": "パッチノート",
+   "publishedAt": "2026-12-29T15:00:00+09:00",
+   "source": "試験用サンプル",
+   "official": true,
+   "url": ""
+  },
+  {
+   "title": "【試験用】情報アカウント表示の見本（非公式）",
+   "category": "情報",
+   "publishedAt": "2026-12-29T15:00:00+09:00",
+   "source": "試験用サンプル",
+   "official": false,
+   "url": ""
+  }
+ ]
+}
