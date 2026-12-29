@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": "2.0.0",
- "generatedAt": "2026-12-29T06:49:14Z",
+ "dataVersion": "4.0.0",
+ "generatedAt": "2026-12-29T17:30:00+09:00",
  "datasets": {
   "maps": {
    "file": "maps.json",
@@ -10,8 +10,8 @@
   },
   "characters": {
    "file": "characters.json",
-   "updatedAt": "2026-12-29T15:00:00+09:00",
-   "sha256": "8b9e9ca19f2eb84eb84b90fb8bcb786c619a7e5e156531772331802506cdfa39"
+   "updatedAt": "2026-12-29T17:30:00+09:00",
+   "sha256": "9df76441f6282cb6eb9ea4466227e199e57a76b645948d8121157ede3ebd2b6f"
   },
   "weapons": {
    "file": "weapons.json",

@@ -1,69 +1,1213 @@
 {
- "schemaVersion": 1,
- "updatedAt": "2026-12-29T15:00:00+09:00",
- "source": "試験用サンプル",
- "verified": false,
- "testData": true,
+ "schemaVersion": 2,
+ "updatedAt": "2026-12-29T17:30:00+09:00",
+ "source": "EA公式キャラクターページ＋EA公式レジェンドガイド（2026-12-29確認、シーズン31スプリット2時点）",
+ "verified": true,
+ "testData": false,
  "characters": [
   {
-   "name": "ブラッドハウンド",
-   "class": "リコン",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "ジブラルタル",
-   "class": "サポート",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "ライフライン",
-   "class": "サポート",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "パスファインダー",
-   "class": "スカーミッシャー",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "レイス",
-   "class": "スカーミッシャー",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "バンガロール",
+   "id": "bangalore",
+   "nameJa": "バンガロール",
+   "nameEn": "Bangalore",
    "class": "アサルト",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
+   "realName": "アニータ・ウィリアムズ",
+   "age": 40,
+   "homeWorld": "グリッドアイアン",
+   "releaseSeason": 0,
+   "profile": "軍人一家に生まれ、IMCの士官として優秀な成績を収めた職業軍人。戦艦の事故で生き別れた兄ジャクソンを探し、故郷へ戻る手段を得るためApexゲームに参戦した。兄との再会を経て、今はレジェンドたちを新たな家族として支えている。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "スモークランチャー",
+     "description": "発煙缶を高速で撃ち出し、着弾時の爆発で煙の壁を展開する。"
+    },
+    "passive": {
+     "nameJa": "駆け足",
+     "description": "スプリント中に攻撃を受けると、短時間だけ移動速度が上がる。"
+    },
+    "ultimate": {
+     "nameJa": "ローリングサンダー",
+     "description": "指定した一帯をゆっくりと進む支援砲撃を要請する。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/bangalore"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
   },
   {
-   "name": "コースティック",
-   "class": "コントローラー",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "ミラージュ",
-   "class": "サポート",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "オクタン",
-   "class": "スカーミッシャー",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "ワットソン",
-   "class": "コントローラー",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
-  },
-  {
-   "name": "クリプト",
+   "id": "bloodhound",
+   "nameJa": "ブラッドハウンド",
+   "nameEn": "Bloodhound",
    "class": "リコン",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
+   "realName": "ブラッドハウンド",
+   "age": 40,
+   "homeWorld": "タロス",
+   "releaseSeason": 0,
+   "profile": "惑星タロスで両親を失い、古の理を重んじる叔父に育てられた追跡者。伝統と近代テクノロジーの両方を用いる狩りの腕前で知られている。愛する者への勝利を捧げるため、古代スカンジナビアの神々への信仰を胸にApexゲームで戦う。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "全能の目",
+     "description": "短時間、眼前の構造物を見通して敵や罠、手掛かりを明らかにする。"
+    },
+    "passive": {
+     "nameJa": "トラッカー",
+     "description": "敵が残した手掛かりを追跡でき、白いカラスが戦場で導いてくれる。"
+    },
+    "ultimate": {
+     "nameJa": "主神のクローク",
+     "description": "近くの者を透明化するデバイスを投げ、移動速度の上昇と敵の強調表示を得る。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/bloodhound"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
   },
   {
-   "name": "レヴナント",
+   "id": "caustic",
+   "nameJa": "コースティック",
+   "nameEn": "Caustic",
+   "class": "コントローラー",
+   "realName": "アレクサンダー・ノックス",
+   "age": 50,
+   "homeWorld": "ガイア",
+   "releaseSeason": 0,
+   "profile": "農薬ガスを開発していた優秀な科学者だったが、生きた細胞を使った実験にのめり込み、研究所を焼失させる事件を起こした。コースティックと名を変え、Apexゲームの参加者を新たな被験者として自作ガスの効力を観察している。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "Noxガストラップ",
+     "description": "Noxガスを放つ容器を最大6つ設置し、射撃や敵の接近で起動させる。ガスは敵にダメージを与えて動きを鈍らせる。"
+    },
+    "passive": {
+     "nameJa": "フィールドリサーチ",
+     "description": "ガスによるダメージやデスボックスの開放、リングコンソールのスキャンで追加のアップグレードポイントを得る。"
+    },
+    "ultimate": {
+     "nameJa": "Noxガスグレネード",
+     "description": "広い範囲をNoxガスで覆い、敵にダメージを与えて動きを鈍らせる。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/caustic"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "gibraltar",
+   "nameJa": "ジブラルタル",
+   "nameEn": "Gibraltar",
+   "class": "サポート",
+   "realName": "マコア・ジブラルタル",
+   "age": 32,
+   "homeWorld": "ソラス",
+   "releaseSeason": 0,
+   "profile": "捜索救援活動を行う両親のもとに生まれた、心優しい巨漢の救助者。事故で父親が腕を失ったことをきっかけに、人を助ける人生を誓った。富や名声を求めてApexゲームに参加した友人たちを守るため、自らも戦場に立っている。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "プロテクトドーム",
+     "description": "内側と外側の両方向からの攻撃を防ぐドームシールドを展開する。"
+    },
+    "passive": {
+     "nameJa": "ガンシールド／モメンタムブースト",
+     "description": "照準を覗くとガンシールドが展開して被弾を防ぐ。また、武器を持たずに最大スプリント速度を数秒維持すると移動速度が上がる。"
+    },
+    "ultimate": {
+     "nameJa": "防衛爆撃",
+     "description": "マークした位置へ迫撃砲の集中攻撃を要請する。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/gibraltar"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "lifeline",
+   "nameJa": "ライフライン",
+   "nameEn": "Lifeline",
+   "class": "サポート",
+   "realName": "アジェイ・チェ",
+   "age": 26,
+   "homeWorld": "プサマテ",
+   "releaseSeason": 0,
+   "profile": "戦争で富を築いた家に生まれたが、その財産の成り立ちを知って家を出て、人道支援組織「フロンティア兵団」に加わった。Apexゲームで得た賞金を困っている人々の支援に充てるため戦っている。相棒の医療ドローンD.O.C.を裂け目から救い出し、改良して共に戦い続けている。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "D.O.C.ヒールドローン",
+     "description": "D.O.C.が近くの味方全員を回復し、展開後は指定した味方に追従させることもできる。"
+    },
+    "passive": {
+     "nameJa": "コンバットグライド",
+     "description": "D.O.C.につかまって数秒間滑空できる。また、D.O.C.を展開して味方を復活させ、自分は自由に動いて防御に回れる。"
+    },
+    "ultimate": {
+     "nameJa": "D.O.C.ヘイロー",
+     "description": "D.O.C.を投げてヘイローシールドシステムを起動する。範囲内の全プレイヤーは回復アイテムや消耗品を速く使用できる。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/lifeline"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "mirage",
+   "nameJa": "ミラージュ",
+   "nameEn": "Mirage",
+   "class": "サポート",
+   "realName": "エリオット・ウィット",
+   "age": 32,
+   "homeWorld": "ソラス",
+   "releaseSeason": 0,
+   "profile": "4人兄弟の末っ子として目立つ術を覚え、技師の母親からホログラム技術を学んだ幻術師。バーテンダーとして働く中でApexゲームの話を聞き、母親に特製のホログラム装置を託されて夢を追うことにした。デコイで相手を出し抜き、観客を魅了する中心的存在となっている。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "サイクアウト",
+     "description": "ホログラフのデコイを発生させて敵を混乱させる。"
+    },
+    "passive": {
+     "nameJa": "神出鬼没",
+     "description": "リスポーンビーコンの使用時や、味方の回復・復活時に自動でクロークが発動する。"
+    },
+    "ultimate": {
+     "nameJa": "パーティーライフ",
+     "description": "操作可能なデコイの集団を展開して敵の注意を引きつける。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/mirage"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "pathfinder",
+   "nameJa": "パスファインダー",
+   "nameEn": "Pathfinder",
    "class": "スカーミッシャー",
-   "note": "試験用データ（詳細はSTEP3で正式投入）"
+   "realName": "パスファインダー",
+   "age": 77,
+   "homeWorld": "プサマテ",
+   "releaseSeason": 0,
+   "profile": "エリア偵察と測量に特化したMRVNで、閉鎖された保管庫で創造主も存在意義も知らないまま起動した。創造主がアウトランズのエネルギー危機を救うために自分を作ったことを知り、自身のスペアパーツから生まれた「子ども」の手掛かりも追っている。楽観的で親切な性格で、戦場でも積極的に友達を作ろうとする。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "グラップリングフック",
+     "description": "グラップリングを使って、移動の難しい場所へ素早く移動できる。"
+    },
+    "passive": {
+     "nameJa": "内部情報",
+     "description": "ケアパッケージやリングコンソール、調査ビーコンをスキャンすると、ジップラインガンが25%再充電され、クールダウンが永久に10秒短縮される。"
+    },
+    "ultimate": {
+     "nameJa": "ジップラインガン",
+     "description": "誰でも使えるジップラインを作成する。エネルギーが充填されている間、ライダーが受けるダメージは50%減少する。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/pathfinder"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "wraith",
+   "nameJa": "レイス",
+   "nameEn": "Wraith",
+   "class": "スカーミッシャー",
+   "realName": "レネイ・ホープ・ブラジー",
+   "age": 34,
+   "homeWorld": "タイフォン",
+   "releaseSeason": 0,
+   "profile": "自身の実験の被験者となったレネイ・ブラジーは、裏切りと隔離の末に記憶を失い、虚空の声に導かれて拘置施設から脱出した。自由を得た今も失われた過去を探し続け、旧IMC施設に関わるApexゲームで戦いながら真実に迫っている。",
+   "abilities": {
+    "passive": {
+     "description": "危機が迫ると謎の声が警告を発する。",
+     "nameJa": "虚空からの声"
+    },
+    "tactical": {
+     "description": "虚空を通って素早く安全に移動し、その間ダメージを受けない。",
+     "nameJa": "虚空へ"
+    },
+    "ultimate": {
+     "description": "2地点を45秒間ポータルでつなぎ、チーム全体が利用できるようにする。",
+     "nameJa": "ディメンションリフト"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/wraith"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "octane",
+   "nameJa": "オクタン",
+   "nameEn": "Octane",
+   "class": "スカーミッシャー",
+   "realName": "オクタビオ・シルバ",
+   "age": 26,
+   "homeWorld": "プサマテ",
+   "releaseSeason": 1,
+   "profile": "シルバ製薬の御曹司オクタビオは、退屈しのぎに命知らずのスタントを繰り返し、事故で両脚を失った。旧友アジェイ・チェの助けで義足を得ると、さらなる刺激を求めてApexゲームに参戦した。",
+   "abilities": {
+    "passive": {
+     "description": "ダメージを受けていない間、体力が徐々に回復し、体力が少ないほど回復量が増える。",
+     "nameJa": "高速修復"
+    },
+    "tactical": {
+     "description": "体力を消費して6秒間移動速度を上げる。再使用すると興奮剤サージとなり、効果が更新されて高速修復も発動する。",
+     "nameJa": "興奮剤"
+    },
+    "ultimate": {
+     "description": "利用者を空へ跳ね上げるジャンプパッドを設置し、空中でダブルジャンプもできる。",
+     "nameJa": "ジャンプパッド"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/octane"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "wattson",
+   "nameJa": "ワットソン",
+   "nameEn": "Wattson",
+   "class": "コントローラー",
+   "realName": "ナタリー・パケット",
+   "age": 24,
+   "homeWorld": "ソラス",
+   "releaseSeason": 2,
+   "profile": "Apexゲーム主任電気技師の娘ナタリーは、幼い頃から電気に才能を示し、拘束変性リングの建造を託される技師に成長した。父を亡くした後、仲間に誘われて自ら造るのに携わったアリーナへ戻り、フェンスとパイロンで戦場を守っている。",
+   "abilities": {
+    "passive": {
+     "description": "アルティメット促進剤でアルティメットがフルチャージされ、促進剤を多く携行できる。シールドもゆっくり回復する。",
+     "nameJa": "天才のひらめき"
+    },
+    "tactical": {
+     "description": "ノードを接続して電気フェンスを作り、触れた敵にダメージを与えて動きを遅くする。ドア近くのフェンスはドアを帯電させる。",
+     "nameJa": "周辺セキュリティ"
+    },
+    "ultimate": {
+     "description": "飛来する兵器を破壊してアークスターに変換し、損傷したシールドを修復する電気パイロンを設置する。",
+     "nameJa": "インターセプターパイロン"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/wattson"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "crypto",
+   "nameJa": "クリプト",
+   "nameEn": "Crypto",
+   "class": "リコン",
+   "realName": "パク・テジュン",
+   "age": 24,
+   "homeWorld": "ガイア",
+   "releaseSeason": 3,
+   "profile": "孤児だったパク・テジュンは、義姉ミラとともにマーシナリー・シンジケートのコンピューター技師となった。Apexゲームの結果を予測するアルゴリズムを発見した後、ミラが姿を消し、彼は殺人の濡れ衣を着せられて身を隠すことになった。潔白を証明するため、ドローンを操るハッカーとしてゲームに参戦している。",
+   "abilities": {
+    "passive": {
+     "description": "スパイドローンが30メートル以内で検知したものを自分と味方が確認できる。味方へ向かって走ると移動速度が上がる。",
+     "nameJa": "ニューロリンク"
+    },
+    "tactical": {
+     "description": "空中カメラ付きドローンを展開し、調査ビーコンやリスポーンビーコン、味方のバナーなどに遠隔で干渉できる。操縦中は本体がクローク状態になり、ドローンは範囲内の敵をマークする。",
+     "nameJa": "スパイドローン"
+    },
+    "ultimate": {
+     "description": "ドローンからEMPを放ち、敵に50のシールドダメージを与えて動きを遅くし、罠を破壊する。",
+     "nameJa": "ドローンEMP"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/crypto"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "revenant",
+   "nameJa": "レヴナント",
+   "nameEn": "Revenant",
+   "class": "スカーミッシャー",
+   "realName": "カレブ・クロス",
+   "age": 359,
+   "homeWorld": null,
+   "releaseSeason": 4,
+   "profile": "かつてマーシナリー・シンジケート最凶の殺し屋だったカレブ・クロスは、死ぬたびにシミュラクラムとして蘇らされ、その事実を忘れるようプログラムされていた。真実を知った彼は、死による解放を得るため保管された頭部を探して狩りを続けている。能力を置き換えられて目覚めた後、その仕業と理由を突き止めようとしている。",
+   "abilities": {
+    "passive": {
+     "description": "近くで見えている体力の低い敵をハイライトする。しゃがみ歩行が速くなり、壁登りも強化される。",
+     "nameJa": "アサシンの本能"
+    },
+    "tactical": {
+     "description": "前方へ力強く飛びかかり、長押しでチャージするとより遠くまで跳べる。",
+     "nameJa": "シャドウパウンス"
+    },
+    "ultimate": {
+     "description": "ダメージをブロックして再生する強力なシャドウを周囲に作り出し、ノックダウン時に再生される。",
+     "nameJa": "フォージシャドウ"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/revenant"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "loba",
+   "nameJa": "ローバ",
+   "nameEn": "Loba",
+   "class": "サポート",
+   "realName": "ローバ・アンドラーデ",
+   "age": 36,
+   "homeWorld": null,
+   "releaseSeason": 5,
+   "profile": "9歳のときにレヴナントに家族を奪われたローバは、盗みで生き延び、ジャンプドライブ・ブレスレットを手に入れて名うての盗賊となった。レヴナントがApexゲームに現れたことで復讐心が再燃し、彼を生かし続けるという形で苦しめるためゲームに参戦している。",
+   "abilities": {
+    "passive": {
+     "description": "近くのスーパーレアとレジェンダリーのアイテムを壁越しに確認でき、非武装時のエイムでピンもできる。鍵なしでアイテム保管庫を開けられる。",
+     "nameJa": "アイフォークオリティ"
+    },
+    "tactical": {
+     "description": "ジャンプドライブ・ブレスレットを投げ、届きにくい場所へテレポートしたり窮地から脱出したりする。",
+     "nameJa": "盗賊の相棒"
+    },
+    "ultimate": {
+     "description": "近くのアイテムをインベントリへテレポートできるポータブルデバイスを配置する。弾薬や小回復アイテム、味方のバナーは無制限に取得できる。",
+     "nameJa": "ブラックマーケットブティック"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/loba"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "rampart",
+   "nameJa": "ランパート",
+   "nameEn": "Rampart",
+   "class": "コントローラー",
+   "realName": "ラムヤ・パリーク",
+   "age": 23,
+   "homeWorld": "ガイア",
+   "releaseSeason": 6,
+   "profile": "ラムヤ・パリークはガイアで人気の改造ショップを営み、アンダーグラウンドのガントレット界でも名を上げた改造職人である。襲撃で店を失ったが、手元に残ったApexカードを自分の実力が認められた証として受け入れ、再起を図っている。",
+   "abilities": {
+    "passive": {
+     "description": "LMGやミニガンの装弾数が増え、リロード速度が上がる。増幅バリケードは進化レベルに応じて耐久力が永続的に上昇する。",
+     "nameJa": "改造ローダー"
+    },
+    "tactical": {
+     "description": "敵の銃弾を防ぎ味方の銃弾を強化する増幅シールドを構築する。壁がダメージを受けるとチャージされ、壁を越えるとスピードブーストが得られる。",
+     "nameJa": "増幅バリケード"
+    },
+    "ultimate": {
+     "description": "大容量マガジンを備えたモバイルミニガンを使用でき、誰でも使える固定式でリロード可能なタレットとして配置もできる。",
+     "nameJa": "モバイルミニガン「シーラ」"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/rampart"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "horizon",
+   "nameJa": "ホライゾン",
+   "nameEn": "Horizon",
+   "class": "スカーミッシャー",
+   "realName": "マリー・ソマーズ博士",
+   "age": 39,
+   "homeWorld": "ソレース",
+   "releaseSeason": 7,
+   "profile": "アウトランズのエネルギー危機を解決するため雇われた天文物理学者で、無限のエネルギーの鍵となる元素ブランシウムを発見した。助手リード博士の裏切りでブラックホールに取り残され、脱出できた時には87年の時が過ぎていた。息子ニュートンとの約束を果たし、時を遡る研究資金を得るためApexゲームに参戦する。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "グラビティリフト",
+     "description": "重力の流れを逆転させてプレイヤーを上へ持ち上げ、脱出時にブーストをかける。"
+    },
+    "passive": {
+     "nameJa": "スペースウォーク",
+     "description": "専用の宇宙服により空中での制御が向上し、落下の衝撃が軽減される。"
+    },
+    "ultimate": {
+     "nameJa": "ブラックホール",
+     "description": "ニュートを展開して極小のブラックホールを発生させ、周囲のプレイヤーを引き寄せる。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/horizon"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "fuse",
+   "nameJa": "ヒューズ",
+   "nameEn": "Fuse",
+   "class": "アサルト",
+   "realName": "ウォルター・フィッツロイ・ジュニア",
+   "age": 55,
+   "homeWorld": "サルボ",
+   "releaseSeason": 8,
+   "profile": "爆発物を愛する歩く破壊兵器で、自信にあふれ後先を考えない性格の持ち主。争いの絶えない惑星サルボで幼なじみのマギーとともに傭兵として生き、血塗られた決闘ボーンケージで人気を集めた。サルボのシンジケート加盟を機に、長年の望みだったApexゲームへの参戦を果たす。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "ナックルクラスター",
+     "description": "着弾時に空中炸裂式の爆発物を連続射出するクラスター爆弾を発射する。"
+    },
+    "passive": {
+     "nameJa": "グレネーダー",
+     "description": "各スロットで所有できるグレネードが1個増え、より遠くへ速く正確に投げられる。爆発ダメージを受けても移動速度が低下しない。"
+    },
+    "ultimate": {
+     "nameJa": "マザーロード",
+     "description": "着弾地点周辺に爆発物を散布する爆弾を発射する。エイム時は遮蔽物を貫通する爆弾を発射する。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/fuse"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "valkyrie",
+   "nameJa": "ヴァルキリー",
+   "nameEn": "Valkyrie",
+   "class": "リコン",
+   "realName": "今原カイリ",
+   "age": 31,
+   "homeWorld": "エンジェリア",
+   "releaseSeason": 9,
+   "profile": "タイタンパイロット「バイパー」の娘で、大胆かつ果敢な性格の持ち主。父を死へ導いた指揮官クーベン・ブリスクを追い詰めた末、命ではなくApexゲームへの招待状を手に入れた。父の機体ノーススターのフライトコアを転用したジェットパックで空を駆ける。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "ミサイルスワーム",
+     "description": "複数の小型ロケットを斉射して敵にダメージを与え、混乱に陥れる。"
+    },
+    "passive": {
+     "nameJa": "VTOLジェット",
+     "description": "ジェットパックを起動して飛行でき、使用中は敵が強調表示される。スカイダイブの着地も改善する。"
+    },
+    "ultimate": {
+     "nameJa": "スカイハイダイブ",
+     "description": "上空へ舞い上がってスカイダイブに移行する。仲間も離陸システムで上昇できる。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/valkyrie"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "seer",
+   "nameJa": "シア",
+   "nameEn": "Seer",
+   "class": "リコン",
+   "realName": "オビ・エドラシム",
+   "age": 27,
+   "homeWorld": "ボレアス",
+   "releaseSeason": 10,
+   "profile": "出生前に災いをもたらすと予言され、呪われた子と見なされて育ったが、両親の愛情と自身の創造性でアリーナの強者へとのし上がった。虐げられ孤立してきた人々が自身の姿を重ね、希望の星として声援を送る存在となった。故郷ボレアスの衛星崩壊を責める声もある中、正しい未来のために戦い続ける。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "フォーカス・オブ・アテンション",
+     "description": "マイクロドローンを呼び出し、壁を貫通する遅延爆風で敵の位置を明らかにし聴覚を奪う。"
+    },
+    "passive": {
+     "nameJa": "ハートシーカー",
+     "description": "エイム時に周辺の敵の心拍を捉えて視覚化する。"
+    },
+    "ultimate": {
+     "nameJa": "ショーケース",
+     "description": "マイクロドローンの球体を作り出し、範囲内で素早く移動したり射撃している敵の位置を明らかにする。球体の中ではダブルジャンプができる。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/seer"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "ash",
+   "nameJa": "アッシュ",
+   "nameEn": "Ash",
+   "class": "スカーミッシャー",
+   "realName": "アシュレイ・リード博士",
+   "age": 122,
+   "homeWorld": null,
+   "releaseSeason": 11,
+   "profile": "元は人間だったアシュレイ・リード博士が、研究所の爆破で死んだ後に脳を人造人間の躯体へ移植されて生まれた存在。力を渇望する冷酷な完璧主義者の人格アッシュと、休眠していたレイの人格が内在する。人を超越した存在だと証明するためApexゲームに参戦する。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "アークスネア",
+     "description": "回転するスネアを投げ、最初に近づいてきた敵にダメージを与えて拘束する。"
+    },
+    "passive": {
+     "nameJa": "捕食者の追跡",
+     "description": "空中で突進できる。"
+    },
+    "ultimate": {
+     "nameJa": "フェーズティア",
+     "description": "狙った場所に一方通行のポータルを開く。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/ash"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "mad-maggie",
+   "nameJa": "マッドマギー",
+   "nameEn": "Mad Maggie",
+   "class": "アサルト",
+   "realName": "マーガレット・コーヒレ",
+   "age": 56,
+   "homeWorld": "サルボ",
+   "releaseSeason": 12,
+   "profile": "サルボの辺境で天涯孤独に育ち、ヒューズとともに傭兵部隊クラックト・タロンを結成して「マッドマギー」と呼ばれるようになった。サルボの独立を守る願いを踏みにじられ、シンジケートに捕えられてApexゲームで死ぬまで戦う判決を受ける。彼女は参戦するが、死ぬのは敵の方だと考えている。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "ライオットドリル",
+     "description": "障害物に取り付けるドリルを撃ち、反対側にいる敵を焼き払う。"
+    },
+    "passive": {
+     "nameJa": "ウォーロードの怒り",
+     "description": "ダメージを与えた敵が一時的にハイライト表示され、ショットガンでの移動が速くなる。"
+    },
+    "ultimate": {
+     "nameJa": "レッカーボール",
+     "description": "スピードブーストパッドを放ち、敵の近くで爆発するボールを投げる。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/mad-maggie"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "newcastle",
+   "nameJa": "ニューキャッスル",
+   "nameEn": "Newcastle",
+   "class": "サポート",
+   "realName": "ジャクソン・ウィリアムズ",
+   "age": 41,
+   "homeWorld": "グリッドアイアン",
+   "releaseSeason": 13,
+   "profile": "本名ジャクソン・ウィリアムズは元IMC最高の兵士で、脱走兵となり死んだと推定されたのを機に過去を捨て、ラモント・クレイグとして家族と暮らしていた。町の騎士ニューキャッスルがギャングに殺されたことを知り、そのアーマーを身に着けてなりすまし、借金返済のためApexゲーム出場を目指す。妹バンガロールに消息を知られる危険も抱えている。",
+   "abilities": {
+    "tactical": {
+     "nameJa": "モバイルプロテクター",
+     "description": "移動可能なエネルギーシールドを放つドローンを投げる。"
+    },
+    "passive": {
+     "nameJa": "傷兵警護",
+     "description": "倒れた味方を引きずりながら蘇生し、自分のリバイブシールドで守る。"
+    },
+    "ultimate": {
+     "nameJa": "キャッスルウォール",
+     "description": "標的にした味方やエリアに向かって飛び、地面に叩きつけて強固なストロングホールドを構築する。"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/newcastle"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "vantage",
+   "nameJa": "ヴァンテージ",
+   "nameEn": "Vantage",
+   "class": "リコン",
+   "realName": "シオマラ \"マーラ\" コントレラス",
+   "age": 19,
+   "homeWorld": "パゴス",
+   "releaseSeason": 14,
+   "profile": "凍てつく惑星パゴスで母ゼニアに育てられたスナイパー。囚人船の残骸を調べたことで母が再び投獄され、その冤罪に世間の注目を集めて母を解放するためApexゲームに参戦した。",
+   "abilities": {
+    "passive": {
+     "description": "サイトを覗くと敵の体力バーとチームシールドレベルを確認でき、ピンで遠くの複数のターゲットを追跡できる。中・長距離スコープでは弾道落下の指標も表示される。",
+     "nameJa": "スポッターレンズ"
+    },
+    "tactical": {
+     "description": "翼を持つ相棒「エコー」を配置し、その位置へ飛ぶ。到達時にダブルジャンプができ、しゃがみでジャンプを中断できる。",
+     "nameJa": "エコー配置"
+    },
+    "ultimate": {
+     "description": "カスタムスナイパーライフルで敵をマークし、自分とチームにダメージボーナスを適用する。射撃するとエイム時に短時間ターゲットレーザーが有効化する。",
+     "nameJa": "スナイパーのマーク"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/vantage"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "catalyst",
+   "nameJa": "カタリスト",
+   "nameEn": "Catalyst",
+   "class": "コントローラー",
+   "realName": "トレッサ・クリスタル・スミス",
+   "age": 30,
+   "homeWorld": "ボレアス",
+   "releaseSeason": 15,
+   "profile": "衰退する惑星ボレアスで生まれ育ち、衛星クレオでテラフォーミング組織の一員として磁性流体の扱いを身につけた。Apexゲームの開催で新しい家族の居場所が奪われ、賞金を稼いで家族を守るため戦う。",
+   "abilities": {
+    "passive": {
+     "description": "長押しでドアを増強し、頑丈にして敵が開けられないようにする。ドアが破壊された場所も増強できる。",
+     "nameJa": "レインフォース"
+    },
+    "tactical": {
+     "description": "敵が近づくとスパイクに変化する磁性流体を投げる。カタリスト自身は敵のスパイクから影響を受けない。",
+     "nameJa": "スパイクストリップ"
+    },
+    "ultimate": {
+     "description": "磁性流体の透過可能な壁を作る。壁を通った敵は移動速度が低下し、一時的に視界が悪くなる。",
+     "nameJa": "フェロバリケード"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/catalyst"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "ballistic",
+   "nameJa": "バリスティック",
+   "nameEn": "Ballistic",
+   "class": "アサルト",
+   "realName": "オーガスト・モンゴメリー・ブリンクマン",
+   "age": 63,
+   "homeWorld": "ガイア",
+   "releaseSeason": 17,
+   "profile": "ブリンクマン家の唯一の跡継ぎで、Apexゲームの前身であるサンダードームゲームのスターだった。仲間の死への罪悪感から約20年隠遁していたが、息子を守るため代わりにApexゲームへ参戦した。",
+   "abilities": {
+    "passive": {
+     "description": "3つ目の武器をスリングに携行できる。スリング武器にはアタッチメントを装備できない。",
+     "nameJa": "スリング"
+    },
+    "tactical": {
+     "description": "当たると敵の武器が射撃のたびにオーバーヒートしていく弾を撃つ。オーバーヒートすると敵はダメージを受ける。",
+     "nameJa": "ウィスラー"
+    },
+    "ultimate": {
+     "description": "発動中、近くの仲間は移動速度とリロード速度が上昇する。自身のスリング武器も強化される。",
+     "nameJa": "テンペスト"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/ballistic"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "conduit",
+   "nameJa": "コンジット",
+   "nameEn": "Conduit",
+   "class": "サポート",
+   "realName": "ロウェナ・ヴァレンティーナ・コーフィー・ディビーナ",
+   "age": 27,
+   "homeWorld": "ネクサス",
+   "releaseSeason": 19,
+   "profile": "故郷ネクサスの再建を目指し、機能停止したモナークタイタンの原子力バッテリーを回収してコンバットリグを作り上げた。放射性物質に体を蝕まれながらも、家族がより良い生活を送れるよう戦い続ける。",
+   "abilities": {
+    "passive": {
+     "description": "戦術アビリティの範囲外にいる仲間や味方のバナー、リスポーンビーコンに向かって走るとスピードがブーストされる。",
+     "nameJa": "セイバースピード"
+    },
+    "tactical": {
+     "description": "仲間にエネルギーを一気に放出し、危機に陥った仲間とコンジットに一時的なシールドを生成する。",
+     "nameJa": "レイディアントトランスファー"
+    },
+    "ultimate": {
+     "description": "敵にダメージを与えて動きを鈍らせるジャミングデバイスの一団を展開する。",
+     "nameJa": "エネルギーバリケード"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/conduit"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "alter",
+   "nameJa": "オルター",
+   "nameEn": "Alter",
+   "class": "スカーミッシャー",
+   "realName": "インリン・ルイ（雷盈灵）",
+   "age": null,
+   "homeWorld": null,
+   "releaseSeason": 21,
+   "profile": "次元移動を可能にするヴォイド技術と快楽への欲求を胸に、次元から次元へと姿を現す。世界が完全なる破滅へ向かう過程に惹かれ、その中で人々の本当の姿を見ることを求めている。",
+   "abilities": {
+    "passive": {
+     "description": "デスボックスとリモートで相互作用してアイテムを1つ取得できる（シールドコアは対象外）。チームメイトのバナーもリモートで取得できる。",
+     "nameJa": "リフトからの贈り物"
+    },
+    "tactical": {
+     "description": "物体を通り抜けられるポータルを作成する。",
+     "nameJa": "ヴォイドパッセージ"
+    },
+    "ultimate": {
+     "description": "すべての仲間が遠隔操作できる合流ポイントを作成する。使用するとフェーズトンネルが開き、合流地点に戻ることができる。",
+     "nameJa": "ヴォイドネクサス"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/alter"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "sparrow",
+   "nameJa": "スパロー",
+   "nameEn": "Sparrow",
+   "class": "リコン",
+   "realName": "エネア・ダビデ・グアリーノ",
+   "age": 20,
+   "homeWorld": "プサマテ",
+   "releaseSeason": 25,
+   "profile": "弓矢の腕と独自の規律で知られる賞金稼ぎ一族クレッシドラ・ロッサ家に生まれたが、一族のやり方に反発して追放された。賞金稼ぎとして身を立てる中ブリスクにスカウトされ、名声を通して家族に再び受け入れられることを願っている。",
+   "abilities": {
+    "passive": {
+     "description": "空中で再びジャンプでき、登りながらジャンプすると壁から跳ね上がってさらに高度を上げられる。ボセックの追加の矢と爆発矢を持ち運ぶこともできる。",
+     "nameJa": "ダブルジャンプ"
+    },
+    "tactical": {
+     "description": "ガントレットからトラッカーを撃ち、視界内を歩く敵を明らかにする。壁越しでも見える軌跡で敵の動きを確認でき、離れた場所から調査ビーコンを発動するためにも使える。",
+     "nameJa": "トラッカーダーツ"
+    },
+    "ultimate": {
+     "description": "着弾した場所に固定する大きなアローを放つ。チャージすると範囲内の全員にダメージを与え、命中した敵の移動速度を低下させる。",
+     "nameJa": "スティンガーボルト"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/sparrow"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
+  },
+  {
+   "id": "axle",
+   "nameJa": "アクセル",
+   "nameEn": "Axle",
+   "class": "スカーミッシャー",
+   "realName": "イサ・ウェグナー",
+   "age": 28,
+   "homeWorld": "サルボ",
+   "releaseSeason": 29,
+   "profile": "サルボの地下バトルレースの真っ只中で育ち、両親が出場していた過激なバイクバトルロイヤル「レッドライン」に没頭した。最終レースの後にブリスクからApexカードを渡され、道か運が尽きるまでスロットル全開で走り続ける。",
+   "abilities": {
+    "passive": {
+     "description": "スライディング中のコントロールが向上する。",
+     "nameJa": "ドリフト"
+    },
+    "tactical": {
+     "description": "使用者をブーストスライドさせるスピードゲートを展開する。",
+     "nameJa": "ニトロゲート"
+    },
+    "ultimate": {
+     "description": "敵を追尾し、着弾時に標的を吹き飛ばすドローンを展開する。",
+     "nameJa": "キックスタート"
+    }
+   },
+   "image": {
+    "type": "placeholder",
+    "url": null,
+    "note": "利用条件を確認できる画像がないためプレースホルダー（EA公式画像・生成画像いずれも未使用）"
+   },
+   "sources": [
+    {
+     "name": "EA公式キャラクターページ",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/characters-hub/axle"
+    },
+    {
+     "name": "EA公式レジェンドガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
+    }
+   ],
+   "verifiedAt": "2026-12-29T17:30:00+09:00"
   }
  ]
 }
