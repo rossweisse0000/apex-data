@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": "4.0.0",
- "generatedAt": "2026-12-29T17:30:00+09:00",
+ "dataVersion": "5.0.0",
+ "generatedAt": "2026-12-29T18:05:00+09:00",
  "datasets": {
   "maps": {
    "file": "maps.json",
@@ -27,6 +27,16 @@
    "file": "parties.json",
    "updatedAt": "2026-12-29T15:00:00+09:00",
    "sha256": "6af1a319469e1ab96a1cb3f0fe1d7c425f7872fc35de2a656da114cbb323f574"
+  },
+  "character_stats": {
+   "file": "character_stats.json",
+   "updatedAt": "2026-12-29T18:05:00+09:00",
+   "sha256": "4dda90c4647876fc7ef0b877d25816c83a30fccbda61c6381503f766ab41cebd"
+  },
+  "party_stats": {
+   "file": "party_stats.json",
+   "updatedAt": "2026-12-29T18:05:00+09:00",
+   "sha256": "056ab99813551a7eaf4bdb6a1c6b576be0bbed2942452a0601a17c1a5c6d6c00"
   }
  }
 }

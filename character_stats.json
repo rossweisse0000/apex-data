@@ -1,0 +1,432 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": "5.0.0",
+ "updatedAt": "2026-12-29T18:05:00+09:00",
+ "sourceUpdatedAt": null,
+ "source": "Apex Legends Status（非公式）",
+ "sourceUrl": "https://apexlegendsstatus.com/game-stats/legends-pick-rates",
+ "official": false,
+ "verified": true,
+ "verifiedAt": "2026-12-29T09:00:00Z",
+ "sampleSize": null,
+ "aggregationPeriod": null,
+ "populationDescription": "Apex Legends StatusのAPIデータベース（約35.6M人）に基づく選択中レジェンドの割合。全モード対象で、公式の全プレイヤー集計ではない。",
+ "changeBasis": "前回比は情報源表示の7日前比（相対変化率％）。ポイント差ではない。",
+ "notes": "情報源ページに集計期間と更新時刻の明記なし（sourceUpdatedAt・aggregationPeriodはnull）。数値は2026-12-29 09:00 UTC頃に公開ページで確認。公開数値の再利用条件を明記した規約は確認できていないため、個人用・非商用・出典明記で使用する。",
+ "populations": {
+  "all": {
+   "labelJa": "全プレイヤー",
+   "populationDescription": "ランクを問わない全プレイヤー（Apex Legends StatusのAPIデータベース約35.6M人、全モード）。公式集計ではない。",
+   "sampleSize": null,
+   "aggregationPeriod": null,
+   "sourceUrl": "https://apexlegendsstatus.com/game-stats/legends-pick-rates",
+   "sourceUpdatedAt": null,
+   "verifiedAt": "2026-12-29T09:00:00Z",
+   "statistics": [
+    {
+     "characterId": "pathfinder",
+     "usageRate": 13.9,
+     "rank": 1,
+     "previousUsageRate": null,
+     "change": 1.92
+    },
+    {
+     "characterId": "octane",
+     "usageRate": 8.1,
+     "rank": 2,
+     "previousUsageRate": null,
+     "change": 0.61
+    },
+    {
+     "characterId": "mad-maggie",
+     "usageRate": 7.4,
+     "rank": 3,
+     "previousUsageRate": null,
+     "change": -3.33
+    },
+    {
+     "characterId": "loba",
+     "usageRate": 7.0,
+     "rank": 4,
+     "previousUsageRate": null,
+     "change": 9.44
+    },
+    {
+     "characterId": "revenant",
+     "usageRate": 5.6,
+     "rank": 5,
+     "previousUsageRate": null,
+     "change": 8.05
+    },
+    {
+     "characterId": "bangalore",
+     "usageRate": 5.4,
+     "rank": 6,
+     "previousUsageRate": null,
+     "change": 0.19
+    },
+    {
+     "characterId": "wraith",
+     "usageRate": 5.2,
+     "rank": 7,
+     "previousUsageRate": null,
+     "change": -2.4
+    },
+    {
+     "characterId": "lifeline",
+     "usageRate": 4.8,
+     "rank": 8,
+     "previousUsageRate": null,
+     "change": -7.89
+    },
+    {
+     "characterId": "vantage",
+     "usageRate": 3.6,
+     "rank": 9,
+     "previousUsageRate": null,
+     "change": -0.26
+    },
+    {
+     "characterId": "fuse",
+     "usageRate": 3.4,
+     "rank": 10,
+     "previousUsageRate": null,
+     "change": -3.12
+    },
+    {
+     "characterId": "gibraltar",
+     "usageRate": 2.9,
+     "rank": 11,
+     "previousUsageRate": null,
+     "change": 7.68
+    },
+    {
+     "characterId": "sparrow",
+     "usageRate": 2.9,
+     "rank": 12,
+     "previousUsageRate": null,
+     "change": 5.1
+    },
+    {
+     "characterId": "conduit",
+     "usageRate": 2.9,
+     "rank": 13,
+     "previousUsageRate": null,
+     "change": 1.05
+    },
+    {
+     "characterId": "alter",
+     "usageRate": 2.9,
+     "rank": 14,
+     "previousUsageRate": null,
+     "change": -4.61
+    },
+    {
+     "characterId": "caustic",
+     "usageRate": 2.6,
+     "rank": 15,
+     "previousUsageRate": null,
+     "change": 1.46
+    },
+    {
+     "characterId": "axle",
+     "usageRate": 2.4,
+     "rank": 16,
+     "previousUsageRate": null,
+     "change": -4.31
+    },
+    {
+     "characterId": "valkyrie",
+     "usageRate": 2.4,
+     "rank": 17,
+     "previousUsageRate": null,
+     "change": 0.63
+    },
+    {
+     "characterId": "seer",
+     "usageRate": 2.2,
+     "rank": 18,
+     "previousUsageRate": null,
+     "change": -9.77
+    },
+    {
+     "characterId": "ash",
+     "usageRate": 2.1,
+     "rank": 19,
+     "previousUsageRate": null,
+     "change": -2.94
+    },
+    {
+     "characterId": "wattson",
+     "usageRate": 2.0,
+     "rank": 20,
+     "previousUsageRate": null,
+     "change": 0.56
+    },
+    {
+     "characterId": "mirage",
+     "usageRate": 1.9,
+     "rank": 21,
+     "previousUsageRate": null,
+     "change": -2.88
+    },
+    {
+     "characterId": "horizon",
+     "usageRate": 1.6,
+     "rank": 22,
+     "previousUsageRate": null,
+     "change": 4.33
+    },
+    {
+     "characterId": "bloodhound",
+     "usageRate": 1.4,
+     "rank": 23,
+     "previousUsageRate": null,
+     "change": -11.52
+    },
+    {
+     "characterId": "crypto",
+     "usageRate": 1.4,
+     "rank": 24,
+     "previousUsageRate": null,
+     "change": -8.67
+    },
+    {
+     "characterId": "catalyst",
+     "usageRate": 1.3,
+     "rank": 25,
+     "previousUsageRate": null,
+     "change": -2.03
+    },
+    {
+     "characterId": "rampart",
+     "usageRate": 1.2,
+     "rank": 26,
+     "previousUsageRate": null,
+     "change": -2.31
+    },
+    {
+     "characterId": "newcastle",
+     "usageRate": 0.9,
+     "rank": 27,
+     "previousUsageRate": null,
+     "change": 2.15
+    },
+    {
+     "characterId": "ballistic",
+     "usageRate": 0.5,
+     "rank": 28,
+     "previousUsageRate": null,
+     "change": 5.01
+    }
+   ]
+  },
+  "masterPredator": {
+   "labelJa": "マスター・プレデター帯",
+   "populationDescription": "マスターおよびエーペックスプレデターのプレイヤー（Apex Legends StatusのAPIデータベース約35.6M人、全モード）。プレデター単独の集計ではない。",
+   "sampleSize": null,
+   "aggregationPeriod": null,
+   "sourceUrl": "https://apexlegendsstatus.com/game-stats/legends-pick-rates/Masterpred",
+   "sourceUpdatedAt": null,
+   "verifiedAt": "2026-12-29T09:00:00Z",
+   "statistics": [
+    {
+     "characterId": "pathfinder",
+     "usageRate": 19.4,
+     "rank": 1,
+     "previousUsageRate": null,
+     "change": -7.87
+    },
+    {
+     "characterId": "loba",
+     "usageRate": 17.0,
+     "rank": 2,
+     "previousUsageRate": null,
+     "change": 3.96
+    },
+    {
+     "characterId": "revenant",
+     "usageRate": 12.6,
+     "rank": 3,
+     "previousUsageRate": null,
+     "change": 3.32
+    },
+    {
+     "characterId": "octane",
+     "usageRate": 11.2,
+     "rank": 4,
+     "previousUsageRate": null,
+     "change": 0.93
+    },
+    {
+     "characterId": "mad-maggie",
+     "usageRate": 6.1,
+     "rank": 5,
+     "previousUsageRate": null,
+     "change": -4.65
+    },
+    {
+     "characterId": "bangalore",
+     "usageRate": 3.9,
+     "rank": 6,
+     "previousUsageRate": null,
+     "change": 2.9
+    },
+    {
+     "characterId": "horizon",
+     "usageRate": 3.5,
+     "rank": 7,
+     "previousUsageRate": null,
+     "change": -5.2
+    },
+    {
+     "characterId": "alter",
+     "usageRate": 3.2,
+     "rank": 8,
+     "previousUsageRate": null,
+     "change": -5.24
+    },
+    {
+     "characterId": "gibraltar",
+     "usageRate": 3.2,
+     "rank": 9,
+     "previousUsageRate": null,
+     "change": 26.69
+    },
+    {
+     "characterId": "wraith",
+     "usageRate": 2.9,
+     "rank": 10,
+     "previousUsageRate": null,
+     "change": 6.3
+    },
+    {
+     "characterId": "vantage",
+     "usageRate": 1.9,
+     "rank": 11,
+     "previousUsageRate": null,
+     "change": 8.45
+    },
+    {
+     "characterId": "axle",
+     "usageRate": 1.7,
+     "rank": 12,
+     "previousUsageRate": null,
+     "change": 15.76
+    },
+    {
+     "characterId": "seer",
+     "usageRate": 1.6,
+     "rank": 13,
+     "previousUsageRate": null,
+     "change": -9.04
+    },
+    {
+     "characterId": "crypto",
+     "usageRate": 1.4,
+     "rank": 14,
+     "previousUsageRate": null,
+     "change": -1.61
+    },
+    {
+     "characterId": "sparrow",
+     "usageRate": 1.4,
+     "rank": 15,
+     "previousUsageRate": null,
+     "change": -11.87
+    },
+    {
+     "characterId": "conduit",
+     "usageRate": 1.3,
+     "rank": 16,
+     "previousUsageRate": null,
+     "change": -4.39
+    },
+    {
+     "characterId": "valkyrie",
+     "usageRate": 1.2,
+     "rank": 17,
+     "previousUsageRate": null,
+     "change": 6.38
+    },
+    {
+     "characterId": "lifeline",
+     "usageRate": 1.2,
+     "rank": 18,
+     "previousUsageRate": null,
+     "change": 11.76
+    },
+    {
+     "characterId": "caustic",
+     "usageRate": 0.8,
+     "rank": 19,
+     "previousUsageRate": null,
+     "change": 20.28
+    },
+    {
+     "characterId": "catalyst",
+     "usageRate": 0.8,
+     "rank": 20,
+     "previousUsageRate": null,
+     "change": -23.25
+    },
+    {
+     "characterId": "ash",
+     "usageRate": 0.7,
+     "rank": 21,
+     "previousUsageRate": null,
+     "change": -4.1
+    },
+    {
+     "characterId": "newcastle",
+     "usageRate": 0.6,
+     "rank": 22,
+     "previousUsageRate": null,
+     "change": 32.48
+    },
+    {
+     "characterId": "wattson",
+     "usageRate": 0.6,
+     "rank": 23,
+     "previousUsageRate": null,
+     "change": -18.65
+    },
+    {
+     "characterId": "fuse",
+     "usageRate": 0.6,
+     "rank": 24,
+     "previousUsageRate": null,
+     "change": 19.57
+    },
+    {
+     "characterId": "mirage",
+     "usageRate": 0.6,
+     "rank": 25,
+     "previousUsageRate": null,
+     "change": 37.99
+    },
+    {
+     "characterId": "rampart",
+     "usageRate": 0.3,
+     "rank": 26,
+     "previousUsageRate": null,
+     "change": -16.77
+    },
+    {
+     "characterId": "bloodhound",
+     "usageRate": 0.2,
+     "rank": 27,
+     "previousUsageRate": null,
+     "change": -13.08
+    },
+    {
+     "characterId": "ballistic",
+     "usageRate": 0.2,
+     "rank": 28,
+     "previousUsageRate": null,
+     "change": 17.27
+    }
+   ]
+  }
+ }
+}

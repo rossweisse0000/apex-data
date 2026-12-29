@@ -1,0 +1,237 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": "5.0.0",
+ "updatedAt": "2026-12-29T18:05:00+09:00",
+ "sourceUpdatedAt": "2026-12-29T08:49:00Z",
+ "source": "Apex Legends Status（非公式）",
+ "sourceUrl": "https://apexlegendsstatus.com/game-stats/ranked-distribution",
+ "official": false,
+ "verified": true,
+ "verifiedAt": "2026-12-29T09:00:00Z",
+ "sampleSize": 31637,
+ "aggregationPeriod": "2026-12-15〜2026-12-29（シーズン31スプリット2）",
+ "populationDescription": "Apex Legends Statusが追跡したプレデター入り部隊（ランクマッチ）。全プレデター部隊の完全な集計ではない。",
+ "notes": "上位20構成のみ収録。出現率は情報源表示のShare（全31,637部隊に対する割合）。公開数値の再利用条件を明記した規約は確認できていないため、個人用・非商用・出典明記で使用する。",
+ "parties": [
+  {
+   "rank": 1,
+   "characterIds": [
+    "loba",
+    "pathfinder",
+    "revenant"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 13.0,
+   "squadCount": 4099
+  },
+  {
+   "rank": 2,
+   "characterIds": [
+    "loba",
+    "octane",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 8.1,
+   "squadCount": 2571
+  },
+  {
+   "rank": 3,
+   "characterIds": [
+    "loba",
+    "octane",
+    "revenant"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 4.1,
+   "squadCount": 1311
+  },
+  {
+   "rank": 4,
+   "characterIds": [
+    "octane",
+    "pathfinder",
+    "revenant"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 3.9,
+   "squadCount": 1239
+  },
+  {
+   "rank": 5,
+   "characterIds": [
+    "loba",
+    "mad-maggie",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 3.4,
+   "squadCount": 1077
+  },
+  {
+   "rank": 6,
+   "characterIds": [
+    "crypto",
+    "loba",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.8,
+   "squadCount": 567
+  },
+  {
+   "rank": 7,
+   "characterIds": [
+    "gibraltar",
+    "loba",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.7,
+   "squadCount": 540
+  },
+  {
+   "rank": 8,
+   "characterIds": [
+    "loba",
+    "pathfinder",
+    "vantage"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.5,
+   "squadCount": 488
+  },
+  {
+   "rank": 9,
+   "characterIds": [
+    "loba",
+    "pathfinder",
+    "seer"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.4,
+   "squadCount": 456
+  },
+  {
+   "rank": 10,
+   "characterIds": [
+    "alter",
+    "loba",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.4,
+   "squadCount": 448
+  },
+  {
+   "rank": 11,
+   "characterIds": [
+    "gibraltar",
+    "pathfinder",
+    "revenant"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.4,
+   "squadCount": 446
+  },
+  {
+   "rank": 12,
+   "characterIds": [
+    "gibraltar",
+    "octane",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.2,
+   "squadCount": 381
+  },
+  {
+   "rank": 13,
+   "characterIds": [
+    "crypto",
+    "loba",
+    "octane"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.1,
+   "squadCount": 336
+  },
+  {
+   "rank": 14,
+   "characterIds": [
+    "bangalore",
+    "loba",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.0,
+   "squadCount": 313
+  },
+  {
+   "rank": 15,
+   "characterIds": [
+    "loba",
+    "octane",
+    "seer"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 1.0,
+   "squadCount": 308
+  },
+  {
+   "rank": 16,
+   "characterIds": [
+    "horizon",
+    "loba",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 0.9,
+   "squadCount": 281
+  },
+  {
+   "rank": 17,
+   "characterIds": [
+    "gibraltar",
+    "octane",
+    "revenant"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 0.8,
+   "squadCount": 239
+  },
+  {
+   "rank": 18,
+   "characterIds": [
+    "loba",
+    "revenant",
+    "seer"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 0.7,
+   "squadCount": 237
+  },
+  {
+   "rank": 19,
+   "characterIds": [
+    "loba",
+    "revenant",
+    "vantage"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 0.7,
+   "squadCount": 230
+  },
+  {
+   "rank": 20,
+   "characterIds": [
+    "lifeline",
+    "octane",
+    "pathfinder"
+   ],
+   "usageRate": null,
+   "occurrenceRate": 0.7,
+   "squadCount": 229
+  }
+ ]
+}
