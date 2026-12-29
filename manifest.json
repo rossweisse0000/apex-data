@@ -1,1 +1,42 @@
-{"schemaVersion":1,"dataVersion":"8.0.0","generatedAt":"2026-12-29T20:08:06+09:00","datasets":{"maps":{"file":"maps.json","updatedAt":"2026-12-29T06:49:14Z","sha256":"9dc2662340d349e961b04ce9a83d21e9d99a356ee9662a3ae6faddc18a71dd40"},"characters":{"file":"characters.json","updatedAt":"2026-12-29T20:08:06+09:00","sha256":"66f2f34a653bf322ae396f3a11e206451c3a26092b4a77ea265cae74b0c44a4e"},"weapons":{"file":"weapons.json","updatedAt":"2026-12-29T18:20:00+09:00","sha256":"8cfa76a2478f8da3b5c7cce410fffcae07befd263f7d2a214f2312567ead2288"},"news":{"file":"news.json","updatedAt":"2026-12-29T18:45:00+09:00","sha256":"a012be825cbd83dcdd25b7f56c902d3b512eef85cc346181849f814e6e534486"},"parties":{"file":"parties.json","updatedAt":"2026-12-29T15:00:00+09:00","sha256":"6af1a319469e1ab96a1cb3f0fe1d7c425f7872fc35de2a656da114cbb323f574"},"character_stats":{"file":"character_stats.json","updatedAt":"2026-12-29T18:05:00+09:00","sha256":"4dda90c4647876fc7ef0b877d25816c83a30fccbda61c6381503f766ab41cebd"},"party_stats":{"file":"party_stats.json","updatedAt":"2026-12-29T18:05:00+09:00","sha256":"056ab99813551a7eaf4bdb6a1c6b576be0bbed2942452a0601a17c1a5c6d6c00"}}}
+{
+ "schemaVersion": 1,
+ "dataVersion": "8.0.0",
+ "generatedAt": "2026-12-30T00:55:00+09:00",
+ "datasets": {
+  "maps": {
+   "file": "maps.json",
+   "updatedAt": "2026-12-29T06:49:14Z",
+   "sha256": "9dc2662340d349e961b04ce9a83d21e9d99a356ee9662a3ae6faddc18a71dd40"
+  },
+  "characters": {
+   "file": "characters.json",
+   "updatedAt": "2026-12-29T20:08:06+09:00",
+   "sha256": "66f2f34a653bf322ae396f3a11e206451c3a26092b4a77ea265cae74b0c44a4e"
+  },
+  "weapons": {
+   "file": "weapons.json",
+   "updatedAt": "2026-12-30T00:55:00+09:00",
+   "sha256": "28fc26954ed49ea332484ef494ded215043f859b94efd384ca7364ab2e2a7631"
+  },
+  "news": {
+   "file": "news.json",
+   "updatedAt": "2026-12-29T18:45:00+09:00",
+   "sha256": "a012be825cbd83dcdd25b7f56c902d3b512eef85cc346181849f814e6e534486"
+  },
+  "parties": {
+   "file": "parties.json",
+   "updatedAt": "2026-12-29T15:00:00+09:00",
+   "sha256": "6af1a319469e1ab96a1cb3f0fe1d7c425f7872fc35de2a656da114cbb323f574"
+  },
+  "character_stats": {
+   "file": "character_stats.json",
+   "updatedAt": "2026-12-29T18:05:00+09:00",
+   "sha256": "4dda90c4647876fc7ef0b877d25816c83a30fccbda61c6381503f766ab41cebd"
+  },
+  "party_stats": {
+   "file": "party_stats.json",
+   "updatedAt": "2026-12-29T18:05:00+09:00",
+   "sha256": "056ab99813551a7eaf4bdb6a1c6b576be0bbed2942452a0601a17c1a5c6d6c00"
+  }
+ }
+}

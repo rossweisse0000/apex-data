@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
- "dataVersion": "6.0.0",
- "updatedAt": "2026-12-29T18:20:00+09:00",
- "verifiedAt": "2026-12-29T18:20:00+09:00",
+ "dataVersion": "6.1.0",
+ "updatedAt": "2026-12-30T00:55:00+09:00",
+ "verifiedAt": "2026-12-30T00:55:00+09:00",
  "source": "EA公式武器ガイド（収録・分類）＋PC自由帳（非公式コミュニティ計測、ダメージ・弾数）",
  "official": false,
  "verified": true,
@@ -34,7 +34,7 @@
     25,
     29
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 35,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -96,9 +96,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "flatline",
@@ -116,7 +121,7 @@
     27,
     29
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 35,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -178,9 +183,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "hemlok",
@@ -198,7 +208,7 @@
     27,
     30
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 36,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -260,9 +270,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "r301",
@@ -280,7 +295,7 @@
     28,
     31
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 37,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -342,9 +357,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "nemesis",
@@ -424,9 +444,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "alternator",
@@ -444,7 +469,7 @@
     22,
     26
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 32,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -506,9 +531,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "prowler",
@@ -526,7 +556,7 @@
     30,
     35
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 40,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -588,9 +618,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "r99",
@@ -670,9 +705,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "volt",
@@ -690,7 +730,7 @@
     24,
     27
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 32,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -752,9 +792,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "car",
@@ -772,7 +817,7 @@
     30,
     30
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 36,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -834,9 +879,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "devotion",
@@ -854,7 +904,7 @@
     44,
     48
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 58,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -916,9 +966,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "spitfire",
@@ -936,7 +991,7 @@
     45,
     50
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 60,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -998,9 +1053,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "lstar",
@@ -1018,7 +1078,7 @@
     26,
     28
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 34,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1068,9 +1128,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "rampage",
@@ -1088,7 +1153,7 @@
     34,
     40
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 48,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1150,9 +1215,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "g7",
@@ -1170,7 +1240,7 @@
     14,
     16
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 20,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1232,9 +1302,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "tripletake",
@@ -1252,7 +1327,7 @@
     9,
     10
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 12,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1302,9 +1377,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "3030",
@@ -1357,9 +1437,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "bocek",
@@ -1410,9 +1495,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "longbow",
@@ -1430,7 +1520,7 @@
     10,
     12
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 14,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1480,9 +1570,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "chargerifle",
@@ -1500,7 +1595,7 @@
     8,
     9
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 11,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1550,9 +1645,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "kraber",
@@ -1592,9 +1692,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "sentinel",
@@ -1612,7 +1717,7 @@
     6,
     7
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 9,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1662,9 +1767,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "eva8",
@@ -1717,9 +1827,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "mastiff",
@@ -1772,9 +1887,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "mozambique",
@@ -1831,9 +1951,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "peacekeeper",
@@ -1886,9 +2011,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "re45",
@@ -1906,7 +2036,7 @@
     21,
     24
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 30,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -1956,9 +2086,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "p2020",
@@ -1976,7 +2111,7 @@
     11,
     12
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 15,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -2030,9 +2165,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   },
   {
    "id": "wingman",
@@ -2050,7 +2190,7 @@
     7,
     8
    ],
-   "redMagazineSize": null,
+   "redMagazineSize": 10,
    "supportedAttachments": [
     {
      "slot": "magazine",
@@ -2104,9 +2244,14 @@
      "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
      "type": "unofficial",
      "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    },
+    {
+     "name": "Apex Weapon Stats（ttkdb、非公式・赤マガジン弾数）",
+     "type": "unofficial",
+     "url": "https://apex-legends.ttkdb.com/en/armory"
     }
    ],
-   "verifiedAt": "2026-12-29T18:20:00+09:00"
+   "verifiedAt": "2026-12-30T00:55:00+09:00"
   }
  ]
 }
