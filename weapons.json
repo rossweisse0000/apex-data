@@ -1,71 +1,2112 @@
 {
- "schemaVersion": 1,
- "updatedAt": "2026-12-29T15:00:00+09:00",
- "source": "試験用サンプル",
- "verified": false,
- "testData": true,
+ "schemaVersion": 2,
+ "dataVersion": "6.0.0",
+ "updatedAt": "2026-12-29T18:20:00+09:00",
+ "verifiedAt": "2026-12-29T18:20:00+09:00",
+ "source": "EA公式武器ガイド（収録・分類）＋PC自由帳（非公式コミュニティ計測、ダメージ・弾数）",
+ "official": false,
+ "verified": true,
+ "testData": false,
+ "damageNote": "ダメージ・弾数はEA公式未公表のためコミュニティ計測値（2026-12-10時点シーズン31）。胴体ダメージは1発（ペレット）あたり。ペレット武器は1射撃合計＝1発×ペレット数",
  "categories": [
+  "アサルトライフル",
+  "サブマシンガン",
+  "ショットガン",
+  "ライトマシンガン",
+  "マークスマン武器",
+  "スナイパー",
+  "ピストル"
+ ],
+ "weapons": [
   {
-   "label": "アサルトライフル",
-   "weapons": [
+   "id": "havoc",
+   "nameJa": "ハボック",
+   "nameEn": "HAVOC Rifle",
+   "category": "アサルトライフル",
+   "ammoType": "エネルギーアモ",
+   "baseDamage": 19,
+   "headDamage": 25,
+   "pelletCount": 1,
+   "baseMagazineSize": 18,
+   "magazineSizes": [
+    18,
+    21,
+    25,
+    29
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
     {
-     "name": "R-301カービン"
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
     },
     {
-     "name": "フラットライン"
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": null,
+     "redAvailable": false,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": null
+     }
     },
     {
-     "name": "ヘムロック"
-    },
-    {
-     "name": "ハボック"
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
     }
-   ]
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
   },
   {
-   "label": "サブマシンガン",
-   "weapons": [
+   "id": "flatline",
+   "nameJa": "フラットライン",
+   "nameEn": "VK-47 Flatline",
+   "category": "アサルトライフル",
+   "ammoType": "ヘビーアモ",
+   "baseDamage": 20,
+   "headDamage": 26,
+   "pelletCount": 1,
+   "baseMagazineSize": 19,
+   "magazineSizes": [
+    19,
+    23,
+    27,
+    29
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
     {
-     "name": "R-99"
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
     },
     {
-     "name": "ボルトSMG"
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": null,
+     "redAvailable": false,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": null
+     }
     },
     {
-     "name": "CAR SMG"
-    },
-    {
-     "name": "オルタネーター"
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
     }
-   ]
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
   },
   {
-   "label": "ショットガン",
-   "weapons": [
+   "id": "hemlok",
+   "nameJa": "ヘムロック",
+   "nameEn": "Hemlok Burst AR",
+   "category": "アサルトライフル",
+   "ammoType": "ヘビーアモ",
+   "baseDamage": 21,
+   "headDamage": 29,
+   "pelletCount": 1,
+   "baseMagazineSize": 21,
+   "magazineSizes": [
+    21,
+    24,
+    27,
+    30
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
     {
-     "name": "ピースキーパー"
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
     },
     {
-     "name": "マスティフ"
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
     },
     {
-     "name": "EVA-8"
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
     }
-   ]
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 3,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
   },
   {
-   "label": "スナイパーライフル",
-   "weapons": [
+   "id": "r301",
+   "nameJa": "R-301カービン",
+   "nameEn": "R-301 Carbine",
+   "category": "アサルトライフル",
+   "ammoType": "ライトアモ",
+   "baseDamage": 15,
+   "headDamage": 20,
+   "pelletCount": 1,
+   "baseMagazineSize": 21,
+   "magazineSizes": [
+    21,
+    23,
+    28,
+    31
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
     {
-     "name": "ロングボウ"
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
     },
     {
-     "name": "センチネル"
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
     },
     {
-     "name": "チャージライフル"
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
     }
-   ]
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "nemesis",
+   "nameJa": "ネメシス",
+   "nameEn": "Nemesis Burst AR",
+   "category": "アサルトライフル",
+   "ammoType": "エネルギーアモ",
+   "baseDamage": 17,
+   "headDamage": 22,
+   "pelletCount": 1,
+   "baseMagazineSize": 16,
+   "magazineSizes": [
+    16,
+    20,
+    24,
+    28
+   ],
+   "redMagazineSize": 32,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "alternator",
+   "nameJa": "オルタネーター",
+   "nameEn": "Alternator SMG",
+   "category": "サブマシンガン",
+   "ammoType": "ライトアモ",
+   "baseDamage": 18,
+   "headDamage": 23,
+   "pelletCount": 1,
+   "baseMagazineSize": 18,
+   "magazineSizes": [
+    18,
+    20,
+    22,
+    26
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "ダブルタップ時の数値は含まない",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "prowler",
+   "nameJa": "プラウラー",
+   "nameEn": "Prowler Burst PDW",
+   "category": "サブマシンガン",
+   "ammoType": "ヘビーアモ",
+   "baseDamage": 16,
+   "headDamage": 20,
+   "pelletCount": 1,
+   "baseMagazineSize": 20,
+   "magazineSizes": [
+    20,
+    25,
+    30,
+    35
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 5,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "r99",
+   "nameJa": "R-99",
+   "nameEn": "R-99 SMG",
+   "category": "サブマシンガン",
+   "ammoType": "ライトアモ",
+   "baseDamage": 12,
+   "headDamage": 15,
+   "pelletCount": 1,
+   "baseMagazineSize": 18,
+   "magazineSizes": [
+    18,
+    21,
+    24,
+    27
+   ],
+   "redMagazineSize": 33,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "volt",
+   "nameJa": "ボルトSMG",
+   "nameEn": "Volt SMG",
+   "category": "サブマシンガン",
+   "ammoType": "エネルギーアモ",
+   "baseDamage": 16,
+   "headDamage": 20,
+   "pelletCount": 1,
+   "baseMagazineSize": 19,
+   "magazineSizes": [
+    19,
+    22,
+    24,
+    27
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "car",
+   "nameJa": "C.A.R. SMG",
+   "nameEn": "C.A.R. SMG",
+   "category": "サブマシンガン",
+   "ammoType": "ライトアモ／ヘビーアモ",
+   "baseDamage": 13,
+   "headDamage": 17,
+   "pelletCount": 1,
+   "baseMagazineSize": 20,
+   "magazineSizes": [
+    20,
+    26,
+    30,
+    30
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 4,
+   "akimbo": null,
+   "note": "ライト・ヘビー両対応",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "devotion",
+   "nameJa": "ディボーション",
+   "nameEn": "Devotion LMG",
+   "category": "ライトマシンガン",
+   "ammoType": "エネルギーアモ",
+   "baseDamage": 16,
+   "headDamage": 20,
+   "pelletCount": 1,
+   "baseMagazineSize": 36,
+   "magazineSizes": [
+    36,
+    40,
+    44,
+    48
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 8,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "spitfire",
+   "nameJa": "スピットファイア",
+   "nameEn": "M600 Spitfire",
+   "category": "ライトマシンガン",
+   "ammoType": "ライトアモ",
+   "baseDamage": 21,
+   "headDamage": 26,
+   "pelletCount": 1,
+   "baseMagazineSize": 35,
+   "magazineSizes": [
+    35,
+    40,
+    45,
+    50
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 7,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "lstar",
+   "nameJa": "Lスター",
+   "nameEn": "L-STAR EMG",
+   "category": "ライトマシンガン",
+   "ammoType": "エネルギーアモ",
+   "baseDamage": 19,
+   "headDamage": 24,
+   "pelletCount": 1,
+   "baseMagazineSize": 22,
+   "magazineSizes": [
+    22,
+    24,
+    26,
+    28
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 8,
+   "akimbo": null,
+   "note": "弾数はオーバーヒートまでの射撃数",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "rampage",
+   "nameJa": "ランページ",
+   "nameEn": "Rampage LMG",
+   "category": "ライトマシンガン",
+   "ammoType": "ヘビーアモ",
+   "baseDamage": 29,
+   "headDamage": 36,
+   "pelletCount": 1,
+   "baseMagazineSize": 28,
+   "magazineSizes": [
+    28,
+    32,
+    34,
+    40
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
+    },
+    {
+     "slot": "stock",
+     "labelJa": "標準ストック",
+     "redName": "アジャイル標準ストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "移動速度ペナルティ解消＋ADS移動速度上昇、取り回しは紫同等。代償：弾数減少"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 6,
+   "akimbo": null,
+   "note": "テルミット強化時の数値は含まない",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "g7",
+   "nameJa": "G7スカウト",
+   "nameEn": "G7 Scout",
+   "category": "マークスマン武器",
+   "ammoType": "ライトアモ",
+   "baseDamage": 33,
+   "headDamage": 48,
+   "pelletCount": 1,
+   "baseMagazineSize": 10,
+   "magazineSizes": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "barrel",
+     "labelJa": "バレルスタビライザー",
+     "redName": "ヘッドシーカーバレル",
+     "redAvailable": true,
+     "effects": {
+      "white": "反動軽減（白）",
+      "blue": "反動軽減（青）",
+      "purple": "反動軽減（紫）",
+      "red": "頭部ダメージ増加＋反動は紫同等。代償：腰撃ち精度低下。増加量は未確認"
+     }
+    },
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 2,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "tripletake",
+   "nameJa": "トリプルテイク",
+   "nameEn": "Triple Take",
+   "category": "マークスマン武器",
+   "ammoType": "エネルギーアモ",
+   "baseDamage": 22,
+   "headDamage": 33,
+   "pelletCount": 3,
+   "baseMagazineSize": 6,
+   "magazineSizes": [
+    6,
+    7,
+    9,
+    10
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 1,
+   "akimbo": null,
+   "note": "1射撃で3発同時発射",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "3030",
+   "nameJa": "30-30リピーター",
+   "nameEn": "30-30 Repeater",
+   "category": "マークスマン武器",
+   "ammoType": "ミシックアモ",
+   "baseDamage": 51,
+   "headDamage": 71,
+   "pelletCount": 1,
+   "baseMagazineSize": 10,
+   "magazineSizes": [
+    10
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": null,
+   "note": "ケアパッケージ武器。チャージ最大時は胴71／頭99。シャッターキャップの数値は含まない",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "bocek",
+   "nameJa": "ボセックボウ",
+   "nameEn": "Bocek Compound Bow",
+   "category": "マークスマン武器",
+   "ammoType": "矢",
+   "baseDamage": 60,
+   "headDamage": 90,
+   "pelletCount": 1,
+   "baseMagazineSize": null,
+   "magazineSizes": null,
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": null,
+   "note": "フルチャージ時の数値。マガジンはなく矢を直接装填する",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "longbow",
+   "nameJa": "ロングボウ",
+   "nameEn": "Longbow DMR",
+   "category": "スナイパー",
+   "ammoType": "スナイパーアモ",
+   "baseDamage": 60,
+   "headDamage": 108,
+   "pelletCount": 1,
+   "baseMagazineSize": 6,
+   "magazineSizes": [
+    6,
+    8,
+    10,
+    12
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 1,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "chargerifle",
+   "nameJa": "チャージライフル",
+   "nameEn": "Charge Rifle",
+   "category": "スナイパー",
+   "ammoType": "スナイパーアモ",
+   "baseDamage": 75,
+   "headDamage": 135,
+   "pelletCount": 1,
+   "baseMagazineSize": 6,
+   "magazineSizes": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 1,
+   "akimbo": null,
+   "note": "最小距離時の数値。距離で最大 胴110／頭198 まで上昇",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "kraber",
+   "nameJa": "クレーバー",
+   "nameEn": "Kraber .50-Cal Sniper",
+   "category": "スナイパー",
+   "ammoType": "ミシックアモ",
+   "baseDamage": 150,
+   "headDamage": 210,
+   "pelletCount": 1,
+   "baseMagazineSize": 4,
+   "magazineSizes": [
+    4
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": null,
+   "note": "ケアパッケージ武器。アタッチメント装着不可",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "sentinel",
+   "nameJa": "センチネル",
+   "nameEn": "Sentinel",
+   "category": "スナイパー",
+   "ammoType": "スナイパーアモ",
+   "baseDamage": 70,
+   "headDamage": 126,
+   "pelletCount": 1,
+   "baseMagazineSize": 4,
+   "magazineSizes": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "sniperStock",
+     "labelJa": "スナイパーストック",
+     "redName": "ラピッドスナイパーストック",
+     "redAvailable": true,
+     "effects": {
+      "white": "取り回し・リロード改善（白）",
+      "blue": "取り回し・リロード改善（青）",
+      "purple": "取り回し・リロード改善（紫）",
+      "red": "取り回しは紫同等。代償：弾数減少（発射速度上昇の数値は表示対象外）"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 1,
+   "akimbo": null,
+   "note": "チャージ時は胴88／頭158",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "eva8",
+   "nameJa": "EVA-8オート",
+   "nameEn": "EVA-8 Auto",
+   "category": "ショットガン",
+   "ammoType": "ショットガンシェル",
+   "baseDamage": 7,
+   "headDamage": 7,
+   "pelletCount": 8,
+   "baseMagazineSize": 8,
+   "magazineSizes": [
+    8
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "bolt",
+     "labelJa": "ショットガンボルト",
+     "redName": null,
+     "redAvailable": false,
+     "effects": {
+      "white": "取り回し改善（白）",
+      "blue": "取り回し改善（青）",
+      "purple": "取り回し改善（紫）",
+      "red": null
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 2,
+   "akimbo": null,
+   "note": "ディスラプター弾（胴8×8）の数値は含まない",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "mastiff",
+   "nameJa": "マスティフ",
+   "nameEn": "Mastiff Shotgun",
+   "category": "ショットガン",
+   "ammoType": "ショットガンシェル",
+   "baseDamage": 19,
+   "headDamage": 16,
+   "pelletCount": 5,
+   "baseMagazineSize": 5,
+   "magazineSizes": [
+    5
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "bolt",
+     "labelJa": "ショットガンボルト",
+     "redName": null,
+     "redAvailable": false,
+     "effects": {
+      "white": "取り回し改善（白）",
+      "blue": "取り回し改善（青）",
+      "purple": "取り回し改善（紫）",
+      "red": null
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 1,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "mozambique",
+   "nameJa": "モザンビーク",
+   "nameEn": "Mozambique Shotgun",
+   "category": "ショットガン",
+   "ammoType": "ミシックアモ",
+   "baseDamage": 18,
+   "headDamage": 23,
+   "pelletCount": 3,
+   "baseMagazineSize": 5,
+   "magazineSizes": [
+    5
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "bolt",
+     "labelJa": "ショットガンボルト",
+     "redName": null,
+     "redAvailable": false,
+     "effects": {
+      "white": "取り回し改善（白）",
+      "blue": "取り回し改善（青）",
+      "purple": "取り回し改善（紫）",
+      "red": null
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": {
+    "magMultiplier": 2,
+    "headDamage": 23,
+    "note": "アキンボ時は弾数が2倍（10発）"
+   },
+   "note": "アキンボ形態はケアパッケージ武器（処刑者ホップアップ付き）",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "peacekeeper",
+   "nameJa": "ピースキーパー",
+   "nameEn": "Peacekeeper",
+   "category": "ショットガン",
+   "ammoType": "ショットガンシェル",
+   "baseDamage": 11,
+   "headDamage": 11,
+   "pelletCount": 9,
+   "baseMagazineSize": 5,
+   "magazineSizes": [
+    5
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "bolt",
+     "labelJa": "ショットガンボルト",
+     "redName": null,
+     "redAvailable": false,
+     "effects": {
+      "white": "取り回し改善（白）",
+      "blue": "取り回し改善（青）",
+      "purple": "取り回し改善（紫）",
+      "red": null
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": 1,
+   "akimbo": null,
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "re45",
+   "nameJa": "RE-45",
+   "nameEn": "RE-45 Auto",
+   "category": "ピストル",
+   "ammoType": "ライトアモ",
+   "baseDamage": 16,
+   "headDamage": 20,
+   "pelletCount": 1,
+   "baseMagazineSize": 15,
+   "magazineSizes": [
+    15,
+    18,
+    21,
+    24
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": null,
+   "note": "バースト時の数値",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "p2020",
+   "nameJa": "P2020",
+   "nameEn": "P2020",
+   "category": "ピストル",
+   "ammoType": "ライトアモ",
+   "baseDamage": 24,
+   "headDamage": 30,
+   "pelletCount": 1,
+   "baseMagazineSize": 9,
+   "magazineSizes": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": {
+    "magMultiplier": 2,
+    "headDamage": 30,
+    "note": "アキンボ時は弾数が2倍"
+   },
+   "note": "ハンマーポイント時の数値は含まない",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
+  },
+  {
+   "id": "wingman",
+   "nameJa": "ウィングマン",
+   "nameEn": "Wingman",
+   "category": "ピストル",
+   "ammoType": "ヘビーアモ",
+   "baseDamage": 45,
+   "headDamage": 68,
+   "pelletCount": 1,
+   "baseMagazineSize": 5,
+   "magazineSizes": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "redMagazineSize": null,
+   "supportedAttachments": [
+    {
+     "slot": "magazine",
+     "labelJa": "拡張マガジン",
+     "redName": "オーバーフローマガジン",
+     "redAvailable": true,
+     "effects": {
+      "white": "弾数が増える（白）",
+      "blue": "弾数が増える（青）",
+      "purple": "弾数が増える（紫）",
+      "red": "紫より弾数が多い。代償：リロード速度低下"
+     }
+    },
+    {
+     "slot": "laser",
+     "labelJa": "レーザーサイト",
+     "redName": "タクティカルレーザー",
+     "redAvailable": true,
+     "effects": {
+      "white": "腰撃ち精度改善（白）",
+      "blue": "腰撃ち精度改善（青）",
+      "purple": "腰撃ち精度改善（紫）",
+      "red": "腰撃ち精度は紫同等＋リロード改善。代償：ADS時の反動制御低下"
+     }
+    }
+   ],
+   "attachmentEffects": "各部位の効果はsupportedAttachments[].effects参照。数値変化は弾数（マガジン／赤ストック）と頭部ダメージ（ヘッドシーカーバレル、増加量未確認）のみ",
+   "redAttachmentLimit": 1,
+   "redStockAmmoReduction": null,
+   "akimbo": {
+    "magMultiplier": 2,
+    "headDamage": 56,
+    "note": "アキンボ時は弾数が2倍、頭部ダメージは56"
+   },
+   "note": "",
+   "image": {
+    "type": "placeholder"
+   },
+   "sources": [
+    {
+     "name": "EA公式武器ガイド",
+     "type": "official",
+     "url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/"
+    },
+    {
+     "name": "EA公式パッチノート（破損アタッチメント）",
+     "type": "official",
+     "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/marked-patch-notes"
+    },
+    {
+     "name": "PC自由帳 武器ダメージ一覧（非公式・コミュニティ計測）",
+     "type": "unofficial",
+     "url": "https://pcfreebook.com/article/apexlegends-weapon-damage-list.html"
+    }
+   ],
+   "verifiedAt": "2026-12-29T18:20:00+09:00"
   }
  ]
 }

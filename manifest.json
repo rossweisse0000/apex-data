@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": "5.0.0",
- "generatedAt": "2026-12-29T18:05:00+09:00",
+ "dataVersion": "6.0.0",
+ "generatedAt": "2026-12-29T18:20:00+09:00",
  "datasets": {
   "maps": {
    "file": "maps.json",
@@ -15,8 +15,8 @@
   },
   "weapons": {
    "file": "weapons.json",
-   "updatedAt": "2026-12-29T15:00:00+09:00",
-   "sha256": "eaa853ee1bff934b5350469e541ff4cf6447207dae8fed850c03f82c725a2184"
+   "updatedAt": "2026-12-29T18:20:00+09:00",
+   "sha256": "8cfa76a2478f8da3b5c7cce410fffcae07befd263f7d2a214f2312567ead2288"
   },
   "news": {
    "file": "news.json",
