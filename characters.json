@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "updatedAt": "2026-12-29T17:30:00+09:00",
+ "updatedAt": "2026-12-29T19:32:00+09:00",
  "source": "EA公式キャラクターページ＋EA公式レジェンドガイド（2026-12-29確認、シーズン31スプリット2時点）",
  "verified": true,
  "testData": false,
@@ -482,7 +482,7 @@
    "id": "revenant",
    "nameJa": "レヴナント",
    "nameEn": "Revenant",
-   "class": "スカーミッシャー",
+   "class": "アサルト",
    "realName": "カレブ・クロス",
    "age": 359,
    "homeWorld": null,
@@ -519,7 +519,7 @@
      "url": "https://help.ea.com/en/articles/apex-legends/abilities/"
     }
    ],
-   "verifiedAt": "2026-12-29T17:30:00+09:00"
+   "verifiedAt": "2026-12-29T19:32:00+09:00"
   },
   {
    "id": "loba",
